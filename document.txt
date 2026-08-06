@@ -1,0 +1,19 @@
+Artificial Intelligence (AI) is the simulation of human intelligence 
+in machines. AI systems can perform tasks like problem solving, 
+learning, and decision making.
+
+Machine Learning is a subset of AI that allows computers to learn 
+from data without being explicitly programmed. It uses algorithms 
+to find patterns in data.
+
+Deep Learning is a type of Machine Learning that uses neural networks 
+with many layers. It is especially useful for image recognition, 
+speech recognition, and natural language processing.
+
+Natural Language Processing (NLP) is a branch of AI that helps 
+computers understand, interpret, and generate human language. 
+ChatGPT and Claude are examples of NLP models.
+
+RAG stands for Retrieval Augmented Generation. It combines a 
+retrieval system with a language model. First relevant documents 
+are retrieved, then the language model uses them to generate answers.
